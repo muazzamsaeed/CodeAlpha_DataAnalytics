@@ -1,0 +1,24 @@
+WEB SCRAPING DATASET SUMMARY REPORT
+
+Source Website: https://quotes.toscrape.com/
+Total Records Collected: 100
+Unique Authors: 50
+Unique Tags: 137
+Average Quote Length: 122.3 characters
+Longest Quote Length: 1084 characters
+Shortest Quote Length: 34 characters
+
+Most Quoted Author: Albert Einstein (10 quotes)
+Most Common Tag: love (14 quotes)
+
+Dataset Columns:
+1. page
+2. quote
+3. author
+4. tags
+5. tag_count
+6. quote_length
+
+Conclusion:
+This project demonstrates how BeautifulSoup can navigate HTML pages, extract structured information,
+follow pagination links, and create a custom dataset for analysis.

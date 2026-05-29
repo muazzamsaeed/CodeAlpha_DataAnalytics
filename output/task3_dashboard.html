@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quote Dataset EDA Dashboard</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #111827;
+      background: #f4f7fb;
+    }
+    header {
+      background: #0f766e;
+      color: white;
+      padding: 28px 40px;
+    }
+    main {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 24px 44px;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 14px;
+      margin-bottom: 22px;
+    }
+    .metric, .panel {
+      background: white;
+      border: 1px solid #dbe4ef;
+      border-radius: 8px;
+      padding: 18px;
+    }
+    .metric strong {
+      display: block;
+      font-size: 30px;
+      margin-bottom: 4px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(480px, 1fr));
+      gap: 18px;
+    }
+    iframe {
+      width: 100%;
+      height: 360px;
+      border: 0;
+      background: white;
+    }
+    h1, h2, p {
+      margin-top: 0;
+    }
+    ul {
+      line-height: 1.7;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Quote Dataset EDA Dashboard</h1>
+    <p>Task 2 and Task 3: exploratory data analysis, visualizations, and data story.</p>
+  </header>
+  <main>
+    <section class="metrics">
+      <div class="metric"><strong>100</strong>Total Records</div>
+      <div class="metric"><strong>50</strong>Unique Authors</div>
+      <div class="metric"><strong>137</strong>Unique Tags</div>
+      <div class="metric"><strong>122.3</strong>Average Quote Length</div>
+      <div class="metric"><strong>2.3</strong>Average Tags Per Quote</div>
+    </section>
+
+    <section class="panel">
+      <h2>Key Data Story</h2>
+      <ul>
+        <li>Albert Einstein is the most frequent author in the dataset.</li>
+        <li>Love is the most common quote theme.</li>
+        <li>The scraper collected data consistently across all pages.</li>
+        <li>Quote length contains a small number of long outliers worth reviewing.</li>
+      </ul>
+    </section>
+
+    <section class="grid">
+      <div class="panel"><iframe src="top_quote_authors.svg" title="Top quote authors"></iframe></div>
+      <div class="panel"><iframe src="top_quote_tags.svg" title="Top quote tags"></iframe></div>
+      <div class="panel"><iframe src="quotes_by_page.svg" title="Quotes by page"></iframe></div>
+      <div class="panel"><iframe src="quote_length_distribution.svg" title="Quote length distribution"></iframe></div>
+      <div class="panel"><iframe src="tag_count_distribution.svg" title="Tag count distribution"></iframe></div>
+    </section>
+  </main>
+</body>
+</html>

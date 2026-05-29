@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="540" viewBox="0 0 940 540">
+    <rect width="100%" height="100%" fill="#ffffff" />
+    <text x="470.0" y="42" text-anchor="middle" font-size="26" font-family="Arial" font-weight="700" fill="#111827">Quote Length Distribution</text>
+    <line x1="80" y1="415" x2="905" y2="415" stroke="#9ca3af" />
+    <line x1="80" y1="75" x2="80" y2="415" stroke="#9ca3af" />
+    
+            <rect x="80.0" y="135.0" width="54.2" height="280.0" fill="#7c3aed" rx="4" />
+            <text x="107.1" y="126.0" text-anchor="middle" font-size="14" fill="#111827">58</text>
+            <text x="107.1" y="464" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-30 107.1 464)">0-99</text>
+            
+            <rect x="148.2" y="270.2" width="54.2" height="144.8" fill="#7c3aed" rx="4" />
+            <text x="175.4" y="261.2" text-anchor="middle" font-size="14" fill="#111827">30</text>
+            <text x="175.4" y="464" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-30 175.4 464)">100-199</text>
+            
+            <rect x="216.5" y="381.2" width="54.2" height="33.8" fill="#7c3aed" rx="4" />
+            <text x="243.6" y="372.2" text-anchor="middle" font-size="14" fill="#111827">7</text>
+            <text x="243.6" y="464" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-30 243.6 464)">200-299</text>
+            
+            <rect x="284.8" y="405.3" width="54.2" height="9.7" fill="#7c3aed" rx="4" />
+            <text x="311.9" y="396.3" text-anchor="middle" font-size="14" fill="#111827">2</text>
+            <text x="311.9" y="464" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-30 311.9 464)">300-399</text>
+            
+            <rect x="353.0" y="415.0" width="54.2" height="0.0" fill="#7c3aed" rx="4" />
+            <text x="380.1" y="406.0" text-anchor="middle" font-size="14" fill="#111827">0</text>
+            <text x="380.1" y="464" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-30 380.1 464)">400-499</text>
+            
+            <rect x="421.2" y="410.2" width="54.2" height="4.8" fill="#7c3aed" rx="4" />
+            <text x="448.4" y="401.2" text-anchor="middle" font-size="14" fill="#111827">1</text>
+            <text x="448.4" y="464" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-30 448.4 464)">500-599</text>
+            
+            <rect x="489.5" y="410.2" width="54.2" height="4.8" fill="#7c3aed" rx="4" />
+            <text x="516.6" y="401.2" text-anchor="middle" font-size="14" fill="#111827">1</text>
+            <text x="516.6" y="464" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-30 516.6 464)">600-699</text>
+            
+            <rect x="557.8" y="415.0" width="54.2" height="0.0" fill="#7c3aed" rx="4" />
+            <text x="584.9" y="406.0" text-anchor="middle" font-size="14" fill="#111827">0</text>
+            <text x="584.9" y="464" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-30 584.9 464)">700-799</text>
+            
+            <rect x="626.0" y="415.0" width="54.2" height="0.0" fill="#7c3aed" rx="4" />
+            <text x="653.1" y="406.0" text-anchor="middle" font-size="14" fill="#111827">0</text>
+            <text x="653.1" y="464" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-30 653.1 464)">800-899</text>
+            
+            <rect x="694.2" y="415.0" width="54.2" height="0.0" fill="#7c3aed" rx="4" />
+            <text x="721.4" y="406.0" text-anchor="middle" font-size="14" fill="#111827">0</text>
+            <text x="721.4" y="464" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-30 721.4 464)">900-999</text>
+            
+            <rect x="762.5" y="410.2" width="54.2" height="4.8" fill="#7c3aed" rx="4" />
+            <text x="789.6" y="401.2" text-anchor="middle" font-size="14" fill="#111827">1</text>
+            <text x="789.6" y="464" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-30 789.6 464)">1000-1099</text>
+            
+            <rect x="830.8" y="415.0" width="54.2" height="0.0" fill="#7c3aed" rx="4" />
+            <text x="857.9" y="406.0" text-anchor="middle" font-size="14" fill="#111827">0</text>
+            <text x="857.9" y="464" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-30 857.9 464)">1100-1199</text>
+            
+    </svg>

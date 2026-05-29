@@ -1,0 +1,49 @@
+Order_ID,Order_Date,Region,Product_Category,Product,Units_Sold,Unit_Price,Cost_Per_Unit,Customer_Type
+1001,2025-01-04,North,Electronics,Wireless Mouse,25,18,9,New
+1002,2025-01-08,South,Furniture,Office Chair,10,85,52,Returning
+1003,2025-01-15,East,Electronics,Keyboard,18,35,18,New
+1004,2025-01-21,West,Stationery,Notebook Pack,40,8,3,Returning
+1005,2025-02-02,North,Electronics,USB Cable,60,6,2,New
+1006,2025-02-11,South,Stationery,Pen Set,75,5,1.5,Returning
+1007,2025-02-17,East,Furniture,Desk Lamp,22,28,14,New
+1008,2025-02-25,West,Electronics,Wireless Mouse,31,18,9,Returning
+1009,2025-03-03,North,Furniture,Office Chair,14,85,52,Returning
+1010,2025-03-12,South,Electronics,Keyboard,24,35,18,New
+1011,2025-03-19,East,Stationery,Notebook Pack,55,8,3,Returning
+1012,2025-03-27,West,Furniture,Desk,7,160,100,New
+1013,2025-04-05,North,Electronics,Headphones,20,45,24,Returning
+1014,2025-04-10,South,Furniture,Desk Lamp,26,28,14,New
+1015,2025-04-18,East,Electronics,USB Cable,70,6,2,Returning
+1016,2025-04-29,West,Stationery,Pen Set,90,5,1.5,New
+1017,2025-05-06,North,Furniture,Desk,8,160,100,Returning
+1018,2025-05-14,South,Electronics,Headphones,28,45,24,New
+1019,2025-05-22,East,Stationery,Notebook Pack,63,8,3,Returning
+1020,2025-05-30,West,Electronics,Keyboard,30,35,18,Returning
+1021,2025-06-07,North,Stationery,Pen Set,85,5,1.5,New
+1022,2025-06-13,South,Furniture,Office Chair,16,85,52,Returning
+1023,2025-06-20,East,Electronics,Wireless Mouse,35,18,9,New
+1024,2025-06-28,West,Furniture,Desk Lamp,29,28,14,Returning
+1025,2025-07-03,North,Electronics,Keyboard,33,35,18,Returning
+1026,2025-07-11,South,Stationery,Notebook Pack,68,8,3,New
+1027,2025-07-18,East,Furniture,Desk,9,160,100,Returning
+1028,2025-07-26,West,Electronics,USB Cable,82,6,2,New
+1029,2025-08-04,North,Furniture,Office Chair,18,85,52,New
+1030,2025-08-12,South,Electronics,Wireless Mouse,43,18,9,Returning
+1031,2025-08-20,East,Electronics,Headphones,34,45,24,New
+1032,2025-08-28,West,Stationery,Pen Set,96,5,1.5,Returning
+1033,2025-09-05,North,Furniture,Desk Lamp,36,28,14,Returning
+1034,2025-09-13,South,Furniture,Desk,11,160,100,New
+1035,2025-09-21,East,Electronics,Keyboard,39,35,18,Returning
+1036,2025-09-29,West,Stationery,Notebook Pack,74,8,3,New
+1037,2025-10-06,North,Electronics,Headphones,41,45,24,New
+1038,2025-10-14,South,Stationery,Pen Set,105,5,1.5,Returning
+1039,2025-10-22,East,Furniture,Office Chair,21,85,52,New
+1040,2025-10-30,West,Electronics,Wireless Mouse,52,18,9,Returning
+1041,2025-11-07,North,Furniture,Desk,13,160,100,Returning
+1042,2025-11-15,South,Electronics,USB Cable,95,6,2,New
+1043,2025-11-23,East,Stationery,Notebook Pack,88,8,3,Returning
+1044,2025-11-30,West,Electronics,Headphones,46,45,24,New
+1045,2025-12-04,North,Electronics,Wireless Mouse,58,18,9,Returning
+1046,2025-12-12,South,Furniture,Office Chair,24,85,52,New
+1047,2025-12-18,East,Electronics,Keyboard,47,35,18,Returning
+1048,2025-12-27,West,Furniture,Desk,15,160,100,New

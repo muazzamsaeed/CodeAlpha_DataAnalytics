@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+    <rect width="100%" height="100%" fill="#ffffff" />
+    <text x="450.0" y="42" text-anchor="middle" font-size="26" font-family="Arial" font-weight="700" fill="#111827">Top Products by Revenue</text>
+    <line x1="90" y1="415" x2="865" y2="415" stroke="#9ca3af" />
+    <line x1="90" y1="75" x2="90" y2="415" stroke="#9ca3af" />
+    
+            <rect x="90.0" y="120.0" width="114.2" height="295.0" fill="#dc2626" rx="4" />
+            <text x="147.1" y="110.0" text-anchor="middle" font-size="13" fill="#111827">$10,080.00</text>
+            <text x="147.1" y="452" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-25 147.1 452)">Desk</text>
+            
+            <rect x="220.2" y="158.8" width="114.2" height="256.2" fill="#dc2626" rx="4" />
+            <text x="277.2" y="148.8" text-anchor="middle" font-size="13" fill="#111827">$8,755.00</text>
+            <text x="277.2" y="452" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-25 277.2 452)">Office Chair</text>
+            
+            <rect x="350.3" y="192.4" width="114.2" height="222.6" fill="#dc2626" rx="4" />
+            <text x="407.4" y="182.4" text-anchor="middle" font-size="13" fill="#111827">$7,605.00</text>
+            <text x="407.4" y="452" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-25 407.4 452)">Headphones</text>
+            
+            <rect x="480.5" y="219.4" width="114.2" height="195.6" fill="#dc2626" rx="4" />
+            <text x="537.6" y="209.4" text-anchor="middle" font-size="13" fill="#111827">$6,685.00</text>
+            <text x="537.6" y="452" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-25 537.6 452)">Keyboard</text>
+            
+            <rect x="610.7" y="286.5" width="114.2" height="128.5" fill="#dc2626" rx="4" />
+            <text x="667.8" y="276.5" text-anchor="middle" font-size="13" fill="#111827">$4,392.00</text>
+            <text x="667.8" y="452" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-25 667.8 452)">Wireless Mouse</text>
+            
+            <rect x="740.8" y="322.4" width="114.2" height="92.6" fill="#dc2626" rx="4" />
+            <text x="797.9" y="312.4" text-anchor="middle" font-size="13" fill="#111827">$3,164.00</text>
+            <text x="797.9" y="452" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-25 797.9 452)">Desk Lamp</text>
+            
+    </svg>

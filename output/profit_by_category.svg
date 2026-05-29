@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="520" viewBox="0 0 900 520">
+    <rect width="100%" height="100%" fill="#ffffff" />
+    <text x="450.0" y="42" text-anchor="middle" font-size="26" font-family="Arial" font-weight="700" fill="#111827">Profit by Product Category</text>
+    <line x1="90" y1="415" x2="865" y2="415" stroke="#9ca3af" />
+    <line x1="90" y1="75" x2="90" y2="415" stroke="#9ca3af" />
+    
+            <rect x="90.0" y="120.0" width="244.3" height="295.0" fill="#7c3aed" rx="4" />
+            <text x="212.2" y="110.0" text-anchor="middle" font-size="13" fill="#111827">$10,220.00</text>
+            <text x="212.2" y="452" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-25 212.2 452)">Electronics</text>
+            
+            <rect x="350.3" y="162.1" width="244.3" height="252.9" fill="#7c3aed" rx="4" />
+            <text x="472.5" y="152.1" text-anchor="middle" font-size="13" fill="#111827">$8,761.00</text>
+            <text x="472.5" y="452" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-25 472.5 452)">Furniture</text>
+            
+            <rect x="610.7" y="313.4" width="244.3" height="101.6" fill="#7c3aed" rx="4" />
+            <text x="732.8" y="303.4" text-anchor="middle" font-size="13" fill="#111827">$3,518.50</text>
+            <text x="732.8" y="452" text-anchor="middle" font-size="13" fill="#374151" transform="rotate(-25 732.8 452)">Stationery</text>
+            
+    </svg>
